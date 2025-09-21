@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Document</title>
+    <style>
+        body {
+            font: .75em sans-serif;
+        }
+
+        h3 {
+            color: blue;
+            text-align: center;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: auto;
+            padding: 2px;
+            background-color: lightblue;
+            border: solid black 6px;
+            border-width: 4px;
+        }
+
+        .span-1 {
+            font-family: Arial;
+        }
+
+        .span-2 {
+            float: right; 
+            font-family: 'Courier New'; 
+            margin-right: 10px;
+        }
+        
+        .span-3 {
+            color: purple;
+        }
+
+        .span-4 {
+            float: right; 
+            padding-right: 5px;
+        }
+
+        .td-1 {
+            background-color: #ddd;
+            text-align: right;
+        }
+
+        .td-2 {
+            text-align: left;
+        }
+        
+        .td-3 {
+            width: 200px; background-color: #ddd; 
+            padding-right:3px; 
+            text-align: right; 
+            font-family: Arial;
+        }
+        .td-4 {
+            background-color: #003366; 
+            color: #fff;
+        }
+
+        .td-input-1 {
+            background-color: white;
+            border: 4px solid black;
+        }
+
+        .td-input-2 {
+            background-color: white;
+            border: 4px solid blue;
+        }
+
+        .td-input-3 {
+            background-color:white;
+            border:4px solid red;
+        }
+        .td-input-4 {
+            background-color:white;
+            border:4px solid purple;
+        }
+        .td-input-5 {
+            background-color:white;
+            border:4px solid green;
+        }
+        .td-input-6 {
+            background-color:white;
+            border:4px solid yellow;
+        }
+        .td-input-7 {
+            background-color:white;
+            border:4px solid aqua;
+        }
+        .td-input-8 {
+            background-color:white;
+            border:4px solid brown;
+        }
+
+    </style>
+</head>
+
+<body>
+    <h3>Practice for Test 1</h3>
+    <table border="1">
+        <tr>
+
+            <td rowspan="3">
+                <p>remove this cell</p>
+            </td>
+            <td width="200px;" class="td-1"><span class="span-1">SF52 NUMBER:</span></td>
+            <td class="td-2" width="250px;">
+                <input name="ctl00$ContentPlaceHolder1$sf52_request_number" type="text"
+                    id="ContentPlaceHolder1_sf52_request_number" placeholder="Request Number" class="td-input-1"
+                    readonly />
+            </td>
+            <td class="td-3">
+                REQUEST
+                DATE:</td>
+            <td class="td-2">
+                <input name="request_date" type="text" id="request_date" placeholder="Request Date" readonly
+                    class="td-input-2" />
+            </td>
+        </tr>
+        <tr>
+            <td class="td-1">HRLoB SF52
+                #:</td>
+            <td class="td-2">
+                <input name="hrlob_sf52num" type="text" id="hrlob_sf52num" placeholder="HRLoB Number"
+                    class="td-input-1" />
+            </td>
+            <td align="right" class="td-1">WTTS #:
+            </td>
+            <td class="td-2">
+                <input name="wtts_number" type="text" id="wtts_number" placeholder="WTTS Number" class="td-input-2" />
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="td-4">
+                EMPLOYEE SECTION
+            </td>
+            <td colspan="2" class="td-4">
+                DATES SECTION
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="8">
+                remove this cell
+            </td>
+            <td class="td-1">EMPLOYEE
+                NAME:</td>
+            <td class="td-2">
+                <input name="employee_name" type="text" id="employee_name" readonly placeholder="Employee Name" required
+                    class="td-input-3" />
+            </td>
+            <td class="td-1">Date
+                Receved by Org:</td>
+            <td class="td-2">
+                <input type="text" name="dtreceivedfmb" id="dtreceivedfmb" placeholder="Date Receved by Org"
+                    class="td-input-4" />
+            </td>
+        </tr>
+        <tr>
+            <td class="td-1">EMPLOYEE
+                ID:</td>
+            <td class="td-2">
+                <input name="employee_id" type="text" id="employee_id" readonly placeholder="Employee ID" required
+                    class="td-input-3" />
+            </td>
+            <td class="td-1">CONCURRENCE
+                DATE:</td>
+            <td class="td-2">
+                <input name="concurrence_date" type="text" id="concurrence_date" placeholder="Concurrance Date"
+                    class="td-input-4" />
+            </td>
+        </tr>
+        <tr>
+            <td class="td-1">HOURS
+                PayPeriod:</td>
+            <td class="td-2">
+                <input name="hours_pp" type="text" id="hours_pp" placeholder="Hrs. Per Pay Period"
+                    class="td-input-3" />
+            </td>
+            <td class="td-1">PROPOSED
+                EFFECTIVE DATE:</td>
+            <td class="td-2">
+                <input name="proposed_effective_date" type="text" id="proposed_effective_date"
+                    placeholder="Proposed Effective Date" class="td-input-4" />
+
+            </td>
+        </tr>
+        <tr>
+            <td class="td-1">ACTION
+                CODE:</td>
+            <td class="td-2">
+
+                <select name="action_code" id="action_code" required>
+                    <option value>-action code-</option>
+                </select>
+            </td>
+            <td class="td-1">NTE
+                DATE:</td>
+            <td class="td-2">
+                <input name="nte_date" type="text" id="nte_date" placeholder="NTE Date"
+                    class="td-input-4" />
+            </td>
+        </tr>
+        <tr>
+            <td class="td-1">ACTION
+                DESCRIPTION:</td>
+            <td class="td-2">
+
+                <select name="action_code_description" id="action_code_description" required>
+                    <option value>-select action description-</option>
+                </select>
+
+            </td>
+            <td class="td-1">ACTUAL
+                EFFECTIVE DATE:</td>
+            <td class="td-2">
+                <input name="actual_effective_date" type="text" id="actual_effective_date"
+                    placeholder="Actual Effective Date" />
+            </td>
+        </tr>
+        <tr>
+            <td>remove this cell</td>
+            <td>remove this cell</td>
+            <td>remove this cell</td>
+            <td>remove this cell</td>
+        </tr>
+        <tr>
+            <td>remove this cell</td>
+            <td>remove this cell</td>
+            <td>remove this cell</td>
+            <td>remove this cell</td>
+        </tr>
+        <tr>
+            <td colspan="2" class="td-4">FROM
+                SECTION</td>
+            <td colspan="2" class="td-4">TO
+                SECTION</td>
+        </tr>
+        <tr>
+            <td rowspan="5">
+                remove this cell
+            </td>
+            <td class="td-1">FROM
+                Position:</td>
+            <td class="td-2">
+                <input name="from_position_id" type="text" id="from_position_id" placeholder="FROM Position ID"
+                    class="td-input-5" />
+                <span class="span-2"></span>
+            </td>
+            <td class="td-1">TO
+                Position:</td>
+            <td class="td-2">
+                <input name="to_position_id" type="text" id="to_position_id" placeholder="TO Position ID"
+                    class="td-input-6" />
+                <span class="span-4"><a id="clear_to_section">Clear</a></span>
+            </td>
+        </tr>
+        <tr>
+            <td class="td-1">FROM
+                Org:</td>
+            <td class="td-2">
+                <input name="from_org" type="text" id="from_org" placeholder="FROM Org"
+                    class="td-input-5" />
+            </td>
+            <td class="td-1">TO
+                Org:</td>
+            <td class="td-2">
+                <input name="to_org" type="text" id="to_org" placeholder="TO Org"
+                    class="td-input-6" />
+            </td>
+        </tr>
+        <tr>
+            <td class="td-1">FROM Org
+                Code:</td>
+            <td class="td-2">
+                <input name="from_orgcode" type="text" id="from_orgcode" placeholder="FROM Org Code"
+                    class="td-input-5" />
+            </td>
+            <td class="td-1">TO Org
+                Code:</td>
+            <td class="td-2">
+                <input name=" to_orgcode" type="text" id=" to_orgcode"
+                    class="td-input-6" placeholder="TO Org Code" />
+            </td>
+        </tr>
+        <tr>
+            <td class="td-1">FROM
+                Position Title:</td>
+            <td class="td-2">
+                <input name="from_position_title" type="text" id="from_position_title" placeholder="FROM Position Title"
+                    class="td-input-5" />
+            </td>
+            <td class="td-1">TO
+                Position Title:</td>
+            <td class="td-2">
+                <input name="to_position_title" type="text" id="to_position_title" placeholder="TO Position Title"
+                    class="td-input-6" />
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="td-4">REQUESTOR
+                SECTION</td>
+            <td colspan="2" class="td-4">AUTHORIZER
+                SECTION</td>
+        </tr>
+        <tr>
+            <td rowspan="5">
+                remove this cell
+            </td>
+            <td class="td-1">REQUESTOR
+                NAME:</td>
+            <td class="td-2">
+                <input name="requestor_name" type="text" id="requestor_name" placeholder="Requestor Name"
+                    class="td-input-7" />
+            </td>
+            <td class="td-1">AUTHORIZER
+                NAME:</td>
+            <td class="td-2">
+                <input name="authorizer_name" type="text" id="authorizer_name" placeholder="Authorizer Name"
+                    class="td-input-8" />
+            </td>
+            
+        </tr>
+        <tr>
+            <td class="td-1">REQUESTOR
+                TITLE:</td>
+            <td class="td-2">
+                <input name="requestor_title" type="text" id="requestor_title" placeholder="Requestor Title"
+                    class="td-input-7" />
+            </td>
+            <td class="td-1">AUTHORIZER
+                TITLE:</td>
+            <td class="td-2">
+                <input name="authorizer_title" type="text" id="authorizer_title" placeholder="Authorizer Title"
+                    class="td-input-8" />
+            </td>
+        </tr>
+
+        <tr>
+            <td class="td-1">DIVISION
+                NUMBER:
+            </td>
+            <td>
+                <input name="sf52seq_number" type="text" id="sf52seq_number" placeholder="Division Number"
+                    class="td-input-7" />
+            </td>
+            <td></td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <td class="td-1">COMMENTS:</td>
+            <td class="td-2" colspan="2">
+                <textarea name="comments" id="comments" cols="55" placeholder="Enter any comments as needed"></textarea>
+            </td>
+            <td>Created by: <span id="created_by" class="span-3">Name</span></td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>
+                <input type="submit" name="submitBtn" id="submitBtn" value="Save Document..." />
+            </td>
+        </tr>
+
+    </table>
+    <p></p>
+
+</body>
+
+</html>
